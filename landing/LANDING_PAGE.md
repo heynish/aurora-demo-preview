@@ -17,7 +17,7 @@ Read the whole brief before building. Copy in quotation blocks and under "Copy" 
 4. **No claims of certification or validation.** Do not write "validated", "certified", "compliant", "approved by" or similar about the product. It is a prototype; the page says so.
 5. **No invented proof.** No testimonials, client logos, star ratings, "trusted by" bars, counters of customers or awards.
 6. **The AI never decides.** Do not write that the AI approves, decides, signs or releases anything. People do.
-7. **Host assets yourself.** Download every asset from the URLs in section 2 and upload it to the GoHighLevel media library. Do not hotlink the source URLs; they are a transfer location only.
+7. **The assets are already in GoHighLevel.** All 67 files are in the media library of the Callista CH account, folder "Validation landing page". Use the URLs in section 2 exactly as given. Do not download, re-upload, rename or replace them, and do not use stock images.
 8. **Do not link to any demo or preview URL.** Visitors reach the demo by booking a walkthrough.
 
 ---
@@ -70,7 +70,7 @@ Teal-tinted panel background (for the "assistant result" cards): `#E6F5F1` with 
 
 ## 2. Asset manifest
 
-**Source location:** `https://heynish.github.io/aurora-demo-preview/landing/` *(transfer only: download, upload to the GoHighLevel media library, then use the media-library URLs)*.
+**Location:** GoHighLevel media library, Callista CH account, folder **Validation landing page** (67 files). Every URL below is public and permanent; use it directly in image, video and favicon elements.
 
 All screenshots come from Callista's working prototype on an invented site, "Aurora Biologics". Every person, machine, vendor and document in them is fictional.
 
@@ -78,77 +78,93 @@ All screenshots come from Callista's working prototype on an invented site, "Aur
 
 | ID | File | Size | Alt text | Use |
 |---|---|---|---|---|
-| A1 | `images/hero-composite.jpg` | 2400×1350 | Isometric model of a biologics plant with two AI assistant results: a validation package being drafted, and a protocol check before QA review | Hero, desktop (fallback if layered build is not possible) |
-| A2 | `images/hero-composite-1200.jpg` | 1200×675 | Same as A1 | Hero, mobile |
-| A3 | `images/plant-site.jpg` | 1376×768 | Isometric model of a biologics manufacturing site: warehouse, upstream, downstream, fill-finish, QC lab, utilities and IT | Hero background layer (layered build) |
-| A4 | `images/og-image.jpg` | 1200×630 | Isometric model of a biologics manufacturing site | Open Graph and Twitter image |
+| A1 | https://files.leadconnectorhq.com/file/6b0ecd848a390e466dab76ee/hero-composite.jpg | 2400×1350 | Isometric model of a biologics plant with two AI assistant results: a validation package being drafted, and a protocol check before QA review | Hero, desktop (fallback if layered build is not possible) |
+| A2 | https://files.leadconnectorhq.com/file/6b0ecd84d58dea3435daf96e/hero-composite-1200.jpg | 1200×675 | Same as A1 | Hero, mobile |
+| A3 | https://files.leadconnectorhq.com/file/6b0ecd8b3abd6588558725d9/plant-site.jpg | 1376×768 | Isometric model of a biologics manufacturing site: warehouse, upstream, downstream, fill-finish, QC lab, utilities and IT | Hero background layer (layered build) |
+| A4 | https://files.leadconnectorhq.com/file/6b0ecd8466f2f87a81a7fe8b/og-image.jpg | 1200×630 | Isometric model of a biologics manufacturing site | Open Graph and Twitter image |
 
 ### 2.2 Assistant result panels (cropped from the product, 2× resolution)
 
 | ID | File | Size | Alt text | Use |
 |---|---|---|---|---|
-| P1 | `screens/panel-package-assistant.webp` | 2328×494 | Package assistant: write a new bioreactor's validation package one document at a time; the assistant drafts each one | Hero layer, section 4 |
-| P2 | `screens/panel-review-assistant.webp` | 2328×404 | Review assistant: 3 of 11 steps need a fix before QA signs off; 58 % chance QA sends it back | Hero layer, section 5 |
-| P3 | `screens/panel-impact-assistant.webp` | 2328×494 | Impact assistant: this change touches 7 of 10 requirements, 5 of them critical | Section 5 |
-| P4 | `screens/panel-vendor-report-reader.webp` | 2328×438 | Vendor report reader: 48 requirements on 21 systems need not be tested again on site | Section 5 |
-| P5 | `screens/panel-deviation-assistant.webp` | 2328×538 | Deviation assistant: 5 similar cases were closed before; the closest took 33 days | Section 5 |
-
-PNG originals with the same names (`.png`) are also available if WebP upload fails.
+| P1 | https://files.leadconnectorhq.com/file/6b0ecd913abd65885587270d/panel-package-assistant.webp | 2328×494 | Package assistant: write a new bioreactor's validation package one document at a time; the assistant drafts each one | Hero layer, section 4 |
+| P2 | https://files.leadconnectorhq.com/file/6b0ecd92ab9c968c9c4247dd/panel-review-assistant.webp | 2328×404 | Review assistant: 3 of 11 steps need a fix before QA signs off; 58 % chance QA sends it back | Hero layer, section 5 |
+| P3 | https://files.leadconnectorhq.com/file/6b0ecd917a860cbfcaff776f/panel-impact-assistant.webp | 2328×494 | Impact assistant: this change touches 7 of 10 requirements, 5 of them critical | Section 5 |
+| P4 | https://files.leadconnectorhq.com/file/6b0ecd92eac38f3578938ec3/panel-vendor-report-reader.webp | 2328×438 | Vendor report reader: 48 requirements on 21 systems need not be tested again on site | Section 5 |
+| P5 | https://files.leadconnectorhq.com/file/6b0ecd918a390e466dab78a0/panel-deviation-assistant.webp | 2328×538 | Deviation assistant: 5 similar cases were closed before; the closest took 33 days | Section 5 |
 
 ### 2.3 Full screens (content area, 2× resolution, 2432×1800)
 
 | ID | File | Alt text | Use / caption |
 |---|---|---|---|
-| S1 | `screens/package-document-editor.webp` | A drafted user requirements document in its template, with the source of every line and the checks before submission | Section 4 |
-| S2 | `screens/engineer-package-overview.webp` | The package page: documents in the order they are written, each unlocked when the one before is submitted | Section 4 (optional) |
-| S3 | `screens/engineer-protocol-review.webp` | An executed OQ protocol in the validation platform with the review assistant's findings on its steps | Section 5 (optional) |
-| S4 | `screens/engineer-change-impact.webp` | A change request in the QMS with the requirements, documents and similar cases it touches | Section 5 (optional) |
-| S5 | `screens/engineer-vendor-library.webp` | Vendor FAT and SAT reports in the library, each with the tests it proves | Section 5 (optional) |
-| S6 | `screens/overview-sixteen-use-cases.webp` | Sixteen AI use cases sorted into Adopt, Extend and Build, ten of them live | Section 5 strip |
-| S7 | `screens/overview-architecture.webp` | Where the assistants sit: systems of record, the AI layer beside them, and the people who decide | Section 6. **Caption required:** "The demo runs on a mock of a validation platform's API. It is not connected to any vendor's product." |
-| S8 | `screens/effort-saved.webp` | The same year's tasks by hand and with the assistants, per assistant | Section 7 |
-| S9 | `screens/overview-facility.webp` | The demo site with its documents and use cases per plant area | Section 7 |
-| S10 | `screens/governance.webp` | What each assistant may do, may not do, and who decides | Section 8 |
-| S11 | `screens/overview-lifecycle.webp` | The validation lifecycle from plan to retirement, with where each assistant helps | Optional |
-| S12 | `screens/validation-flow.webp` | Where validation time goes, rebuilt from the audit trail | Section 5, flow analyst card |
-| S13 | `screens/overview-facility-plant.webp` | The demo site's plant areas and the number of systems in each | Optional |
+| S1 | https://files.leadconnectorhq.com/file/6b0ecd90d58dea3435dafad0/package-document-editor.webp | A drafted user requirements document in its template, with the source of every line and the checks before submission | Section 4 |
+| S2 | https://files.leadconnectorhq.com/file/6b0ecd8e7a860cbfcaff7713/engineer-package-overview.webp | The package page: documents in the order they are written, each unlocked when the one before is submitted | Section 4 (optional) |
+| S3 | https://files.leadconnectorhq.com/file/6b0ecd8e66f2f87a81a80007/engineer-protocol-review.webp | An executed OQ protocol in the validation platform with the review assistant's findings on its steps | Section 5 (optional) |
+| S4 | https://files.leadconnectorhq.com/file/6b0ecd8eab9c968c9c42474d/engineer-change-impact.webp | A change request in the QMS with the requirements, documents and similar cases it touches | Section 5 (optional) |
+| S5 | https://files.leadconnectorhq.com/file/6b0ecd8eeac38f3578938e67/engineer-vendor-library.webp | Vendor FAT and SAT reports in the library, each with the tests it proves | Section 5 (optional) |
+| S6 | https://files.leadconnectorhq.com/file/6b0ecd9066f2f87a81a80065/overview-sixteen-use-cases.webp | Sixteen AI use cases sorted into Adopt, Extend and Build, ten of them live | Section 5 strip |
+| S7 | https://files.leadconnectorhq.com/file/6b0ecd90ab9c968c9c424775/overview-architecture.webp | Where the assistants sit: systems of record, the AI layer beside them, and the people who decide | Section 6. **Caption required:** "The demo runs on a mock of a validation platform's API. It is not connected to any vendor's product." |
+| S8 | https://files.leadconnectorhq.com/file/6b0ecd8e66f2f87a81a80008/effort-saved.webp | The same year's tasks by hand and with the assistants, per assistant | Section 7 |
+| S9 | https://files.leadconnectorhq.com/file/6b0ecd907a860cbfcaff7741/overview-facility.webp | The demo site with its documents and use cases per plant area | Section 7 |
+| S10 | https://files.leadconnectorhq.com/file/6b0ecd8eeac38f3578938e5b/governance.webp | What each assistant may do, may not do, and who decides | Section 8 |
+| S11 | https://files.leadconnectorhq.com/file/6b0ecd906afbbd33f3070735/overview-lifecycle.webp | The validation lifecycle from plan to retirement, with where each assistant helps | Optional |
+| S12 | https://files.leadconnectorhq.com/file/6b0ecd923abd658855872731/validation-flow.webp | Where validation time goes, rebuilt from the audit trail | Section 5, flow analyst card |
+| S13 | https://files.leadconnectorhq.com/file/6b0ecd90ab9c968c9c424785/overview-facility-plant.webp | The demo site's plant areas and the number of systems in each | Optional |
 
 ### 2.4 Animated loops (MP4 H.264 + WebM VP9, no audio, 1216×900, 7–13 s)
 
-For each: use the `.mp4` as the main source and the `.webm` as an alternative source, with the `-poster.jpg` as poster.
+For each loop: use the MP4 as the main source, the WebM as an alternative source, and the poster as the poster image.
 
-| ID | Base name | Length | What it shows | Use |
+| ID | Files | Length | What it shows | Use |
 |---|---|---|---|---|
-| V1 | `videos/loop-package` | 11 s | The package page; "Draft with the assistant" opens a drafted URS, which scrolls past requirements, each with its source, to the open questions and the approval block | Section 4 (main visual) |
-| V2 | `videos/loop-architecture` | 13 s | A request travels from the platform through the access check, retrieval and the rules lane to staging, a person's decision and the signature; a reworded draft that lost its citation is rejected and the cited draft is used | Section 6 (main visual, with the S7 caption) |
-| V3 | `videos/loop-facility` | 13 s | The demo site builds up layer by layer: plant, validation documents, systems of record, use cases | Section 7 |
-| V4 | `videos/loop-lifecycle` | 12 s | The validation lifecycle builds up: equipment qualification, process validation and operation, then the use cases on each stage | Optional |
-| V5 | `videos/loop-review` | 7 s | A protocol with the review assistant's result, scrolling to its findings and why the estimate is 58 % | Section 5, review card (on hover or click) |
-| V6 | `videos/loop-impact` | 7 s | A change request with the impact assistant's result, scrolling to the requirements it touches | Section 5, impact card (on hover or click) |
-
-Example: `videos/loop-package.mp4`, `videos/loop-package.webm`, `videos/loop-package-poster.jpg`.
+| V1 | MP4: https://files.leadconnectorhq.com/file/6b0ecd9b66f2f87a81a801d7/loop-package.mp4<br>WebM: https://files.leadconnectorhq.com/file/6b0ecd9b66f2f87a81a801e3/loop-package.webm<br>Poster: https://files.leadconnectorhq.com/file/6b0ecd9a6afbbd33f3070982/loop-package-poster.jpg | 11 s | The package page; "Draft with the assistant" opens a drafted URS, which scrolls past requirements, each with its source, to the open questions and the approval block | Section 4 (main visual) |
+| V2 | MP4: https://files.leadconnectorhq.com/file/6b0ecd986afbbd33f30708f4/loop-architecture.mp4<br>WebM: https://files.leadconnectorhq.com/file/6b0ecd98ab9c968c9c424949/loop-architecture.webm<br>Poster: https://files.leadconnectorhq.com/file/6b0ecd98d58dea3435dafca4/loop-architecture-poster.jpg | 13 s | A request travels from the platform through the access check, retrieval and the rules lane to staging, a person's decision and the signature; a reworded draft that lost its citation is rejected and the cited draft is used | Section 6 (main visual, with the S7 caption) |
+| V3 | MP4: https://files.leadconnectorhq.com/file/6b0ecd9866f2f87a81a80157/loop-facility.mp4<br>WebM: https://files.leadconnectorhq.com/file/6b0ecd986afbbd33f30708f5/loop-facility.webm<br>Poster: https://files.leadconnectorhq.com/file/6b0ecd985fc450f56facb206/loop-facility-poster.jpg | 13 s | The demo site builds up layer by layer: plant, validation documents, systems of record, use cases | Section 7 |
+| V4 | MP4: https://files.leadconnectorhq.com/file/6b0ecd9aab9c968c9c424991/loop-lifecycle.mp4<br>WebM: https://files.leadconnectorhq.com/file/6b0ecd9a5fc450f56facb24a/loop-lifecycle.webm<br>Poster: https://files.leadconnectorhq.com/file/6b0ecd9966f2f87a81a801a7/loop-lifecycle-poster.jpg | 12 s | The validation lifecycle builds up: equipment qualification, process validation and operation, then the use cases on each stage | Optional |
+| V5 | MP4: https://files.leadconnectorhq.com/file/6b0ecd9b66f2f87a81a801ff/loop-review.mp4<br>WebM: https://files.leadconnectorhq.com/file/6b0ecd9b5fc450f56facb276/loop-review.webm<br>Poster: https://files.leadconnectorhq.com/file/6b0ecd9bab9c968c9c4249e5/loop-review-poster.jpg | 7 s | A protocol with the review assistant's result, scrolling to its findings and why the estimate is 58 % | Section 5, review card (on hover or click) |
+| V6 | MP4: https://files.leadconnectorhq.com/file/6b0ecd99ab9c968c9c424965/loop-impact.mp4<br>WebM: https://files.leadconnectorhq.com/file/6b0ecd99d58dea3435dafcf8/loop-impact.webm<br>Poster: https://files.leadconnectorhq.com/file/6b0ecd996afbbd33f3070942/loop-impact-poster.jpg | 7 s | A change request with the impact assistant's result, scrolling to the requirements it touches | Section 5, impact card (on hover or click) |
 
 ### 2.5 Plant renders and icons
 
 | ID | File | Alt text |
 |---|---|---|
-| R1 | `images/plant-upstream.jpg` | Upstream: single-use bioreactors |
-| R2 | `images/plant-downstream.jpg` | Downstream: chromatography and filtration |
-| R3 | `images/plant-fillfinish.jpg` | Fill-finish: isolator filling line and autoclaves |
-| R4 | `images/plant-qclab.jpg` | QC lab: analytical instruments |
-| R5 | `images/plant-utilities.jpg` | Utilities: clean steam, water and HVAC |
-| R6 | `images/plant-warehouse.jpg` | Warehouse: cold storage and freezers |
-| R7 | `images/plant-itot.jpg` | IT/OT: servers and control systems |
+| R1 | https://files.leadconnectorhq.com/file/6b0ecd867a860cbfcaff75fd/plant-upstream.jpg | Upstream: single-use bioreactors |
+| R2 | https://files.leadconnectorhq.com/file/6b0ecd8466f2f87a81a7fe7f/plant-downstream.jpg | Downstream: chromatography and filtration |
+| R3 | https://files.leadconnectorhq.com/file/6b0ecd84927691569cf4390b/plant-fillfinish.jpg | Fill-finish: isolator filling line and autoclaves |
+| R4 | https://files.leadconnectorhq.com/file/6b0ecd863abd65885587251f/plant-qclab.jpg | QC lab: analytical instruments |
+| R5 | https://files.leadconnectorhq.com/file/6b0ecd8666f2f87a81a7fec3/plant-utilities.jpg | Utilities: clean steam, water and HVAC |
+| R6 | https://files.leadconnectorhq.com/file/6b0ecd867a860cbfcaff7608/plant-warehouse.jpg | Warehouse: cold storage and freezers |
+| R7 | https://files.leadconnectorhq.com/file/6b0ecd848a390e466dab76e2/plant-itot.jpg | IT/OT: servers and control systems |
 
-3D icons, 256×256 PNG with transparent background, in the Callista colours: `icons/icon-<name>.png` where name is one of `assistant, platform, qms, signature, regulators, vendors, upstream, downstream, fillfinish, qclab, utilities, warehouse, itot, cmo, corporate, materials, market`. Display at 56–72px. Alt text: empty (`alt=""`); they are decorative.
+3D icons, 256×256 PNG with transparent background, in the Callista colours. Display at 56–72px. Alt text: empty (`alt=""`); they are decorative. Sections refer to them by name.
+
+| Name | URL |
+|---|---|
+| `icon-assistant` | https://files.leadconnectorhq.com/file/6b0ecd5e927691569cf43472/icon-assistant.png |
+| `icon-platform` | https://files.leadconnectorhq.com/file/6b0ecd60927691569cf434d2/icon-platform.png |
+| `icon-qms` | https://files.leadconnectorhq.com/file/6b0ecd6166f2f87a81a7fa80/icon-qms.png |
+| `icon-signature` | https://files.leadconnectorhq.com/file/6b0ecd615fc450f56facaa18/icon-signature.png |
+| `icon-regulators` | https://files.leadconnectorhq.com/file/6b0ecd613abd658855871f75/icon-regulators.png |
+| `icon-vendors` | https://files.leadconnectorhq.com/file/6b0ecd62ab9c968c9c424071/icon-vendors.png |
+| `icon-upstream` | https://files.leadconnectorhq.com/file/6b0ecd6266f2f87a81a7facd/icon-upstream.png |
+| `icon-downstream` | https://files.leadconnectorhq.com/file/6b0ecd5eeac38f3578938840/icon-downstream.png |
+| `icon-fillfinish` | https://files.leadconnectorhq.com/file/6b0ecd5eab9c968c9c423ffd/icon-fillfinish.png |
+| `icon-qclab` | https://files.leadconnectorhq.com/file/6b0ecd607a860cbfcaff7191/icon-qclab.png |
+| `icon-utilities` | https://files.leadconnectorhq.com/file/6b0ecd627a860cbfcaff71d9/icon-utilities.png |
+| `icon-warehouse` | https://files.leadconnectorhq.com/file/6b0ecd62eac38f357893890e/icon-warehouse.png |
+| `icon-itot` | https://files.leadconnectorhq.com/file/6b0ecd5e8a390e466dab70dc/icon-itot.png |
+| `icon-cmo` | https://files.leadconnectorhq.com/file/6b0ecd5e8a390e466dab70d2/icon-cmo.png |
+| `icon-corporate` | https://files.leadconnectorhq.com/file/6b0ecd5e66f2f87a81a7f9a7/icon-corporate.png |
+| `icon-materials` | https://files.leadconnectorhq.com/file/6b0ecd607a860cbfcaff7185/icon-materials.png |
+| `icon-market` | https://files.leadconnectorhq.com/file/6b0ecd605fc450f56faca9ec/icon-market.png |
 
 ### 2.6 Brand
 
 | File | Use |
 |---|---|
-| `brand/callista-logo.svg` | Header on light backgrounds |
-| `brand/callista-logo-on-dark.svg` | Footer and dark sections |
-| `brand/callista-mark.svg` | Favicon and small marks |
+| https://files.leadconnectorhq.com/file/6b0ecd413abd658855871c15/callista-logo.svg | Header on light backgrounds |
+| https://files.leadconnectorhq.com/file/6b0ecd4166f2f87a81a7f5d6/callista-logo-on-dark.svg | Footer and dark sections |
+| https://files.leadconnectorhq.com/file/6b0ecd413abd658855871c21/callista-mark.svg | Favicon and small marks |
 
 ---
 
@@ -520,7 +536,7 @@ Copy:
 *Background:* ink. Same structure as the iam.callista.ch footer.
 
 Copy:
-- **Column 1:** `brand/callista-logo-on-dark.svg`, then: "AI assistants for validation, from the Callista Group. Swiss advisory and engineering for regulated industries."
+- **Column 1:** the Callista logo for dark backgrounds (section 2.6), then: "AI assistants for validation, from the Callista Group. Swiss advisory and engineering for regulated industries."
 - **Column 2 · On this page:** How it works · Assistants · Governance · How we start · FAQ
 - **Column 3 · Contact:** General-Guisan-Strasse 8, 6300 Zug · +41 43 540 56 85 · info@callista.ch
 - **Column 4 · Callista:** "More about the Callista Group's data engineering and AI portfolio." Link: callista.ch ↗ · Link: Identity & Access Management ↗ (iam.callista.ch)
